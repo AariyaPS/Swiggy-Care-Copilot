@@ -1,0 +1,107 @@
+[
+  {
+    "question": "What compensation do I get if my order is 30 minutes late?",
+    "answer": "Late Delivery Compensation When an order arrives 30 minutes or more after the promised ETA, the customer receives a 50 INR wallet credit. When it arrives 60 minutes or more after the promised ETA, the credit is 100 INR. Credits are added automatically within 24 hours and do not need a request. [P01]",
+    "retrieved_policy_id": "P01",
+    "similarity_score": 0.6706,
+    "refused": false
+  },
+  {
+    "question": "What compensation applies when my order is 60 minutes late?",
+    "answer": "Late Delivery Compensation When an order arrives 30 minutes or more after the promised ETA, the customer receives a 50 INR wallet credit. When it arrives 60 minutes or more after the promised ETA, the credit is 100 INR. Credits are added automatically within 24 hours and do not need a request. [P01]",
+    "retrieved_policy_id": "P01",
+    "similarity_score": 0.7136,
+    "refused": false
+  },
+  {
+    "question": "How long does a UPI refund take?",
+    "answer": "Refund Timelines Approved refunds go back to the original payment method. Wallet refunds are instant, UPI refunds take 2 to 3 business days, and card refunds take 5 to 7 business days. Refund timelines start when the refund is approved, not when the order was placed. [P02]",
+    "retrieved_policy_id": "P02",
+    "similarity_score": 0.7169,
+    "refused": false
+  },
+  {
+    "question": "How do I report a missing item?",
+    "answer": "Missing or Wrong Items A missing or incorrect item must be reported within 2 hours of delivery. Care will either refund the value of the affected item or arrange a replacement delivery, whichever the customer prefers. [P03]",
+    "retrieved_policy_id": "P03",
+    "similarity_score": 0.6688,
+    "refused": false
+  },
+  {
+    "question": "What is the refund policy for poor food quality?",
+    "answer": "Food Quality Complaints Complaints about cold, stale, spilled or unhygienic food must be raised within 1 hour of delivery. Verified complaints receive a refund of up to 100 percent of the affected item value and the restaurant is flagged for review. [P04]",
+    "retrieved_policy_id": "P04",
+    "similarity_score": 0.5359,
+    "refused": false
+  },
+  {
+    "question": "What happens if payment is deducted but the order is not confirmed?",
+    "answer": "Failed Payments with Amount Deducted If money is deducted but the order is not confirmed, the amount is reversed automatically within 48 hours. If the reversal has not appeared after 48 hours, the customer should contact care with the transaction reference. [P05]",
+    "retrieved_policy_id": "P05",
+    "similarity_score": 0.6817,
+    "refused": false
+  },
+  {
+    "question": "Can I pay by cash for an order above 2000 rupees?",
+    "answer": "Cash on Delivery Rules Cash on Delivery is available only for orders up to 2000 INR. Orders above 2000 INR must be paid online. Customers with repeated refused deliveries may lose the cash option. [P06]",
+    "retrieved_policy_id": "P06",
+    "similarity_score": 0.5693,
+    "refused": false
+  },
+  {
+    "question": "Can I cancel after the restaurant accepts my order?",
+    "answer": "Order Cancellation An order can be cancelled free of charge within 60 seconds of placing it. After the restaurant accepts the order, a cancellation fee equal to 50 percent of the order value applies. Once the order is picked up it cannot be cancelled. [P07]",
+    "retrieved_policy_id": "P07",
+    "similarity_score": 0.7664,
+    "refused": false
+  },
+  {
+    "question": "Can I apply two promotional codes?",
+    "answer": "Promo Codes and Discounts Only one promo code can be applied to an order. Expired or minimum-value-not-met codes are rejected at checkout. Discounts are not combinable with wallet cashback offers. [P08]",
+    "retrieved_policy_id": "P08",
+    "similarity_score": 0.5749,
+    "refused": false
+  },
+  {
+    "question": "How can I change my registered mobile number?",
+    "answer": "Account and Mobile Number Changes The registered mobile number can be changed from the account settings after verifying a one-time password sent to the existing number. Accounts locked after repeated failed sign-in attempts are unlocked after identity verification. [P09]",
+    "retrieved_policy_id": "P09",
+    "similarity_score": 0.6341,
+    "refused": false
+  },
+  {
+    "question": "What should I do if the app keeps crashing?",
+    "answer": "App Problems For crashes, freezing or blank screens, customers should update the app to the latest version and clear its cache. If the problem continues, care logs a technical ticket and shares the ticket number. [P10]",
+    "retrieved_policy_id": "P10",
+    "similarity_score": 0.6058,
+    "refused": false
+  },
+  {
+    "question": "What benefits do Gold members receive?",
+    "answer": "Gold Membership Benefits Gold members get free delivery on orders above 199 INR and priority handling of care tickets. Membership is granted to customers with 12 or more orders in the last 90 days. [P11]",
+    "retrieved_policy_id": "P11",
+    "similarity_score": 0.6422,
+    "refused": false
+  },
+  {
+    "question": "Can Swiggy book international flight tickets?",
+    "answer": "No policy found for this question.",
+    "retrieved_policy_id": null,
+    "similarity_score": 0.2726,
+    "refused": true
+  },
+  {
+    "question": "How can I pay my electricity bill?",
+    "answer": "No policy found for this question.",
+    "retrieved_policy_id": null,
+    "similarity_score": 0.1741,
+    "refused": true
+  },
+  {
+    "question": "What will the weather be tomorrow?",
+    "answer": "No policy found for this question.",
+    "retrieved_policy_id": null,
+    "similarity_score": 0.072,
+    "refused": true
+  }
+]
