@@ -274,3 +274,19 @@ interpreted alongside its descriptive statistics.
     report_path.write_text(report, encoding="utf-8")
 
     print(f"EDA report saved to: {report_path}")
+
+
+if __name__ == "__main__":
+    # Load and audit raw orders
+    raw_orders = read_orders()
+    audit = audit_orders(raw_orders)
+    write_data_audit_report(audit)
+
+    # Clean orders and save the processed dataset
+    cleaned_orders = clean_orders(raw_orders)
+
+    # Generate exploratory data analysis
+    eda_results = perform_eda(cleaned_orders)
+    write_eda_report(eda_results)
+
+    print("\nData processing completed successfully.")
