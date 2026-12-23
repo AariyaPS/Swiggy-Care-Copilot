@@ -1,0 +1,4 @@
+model,cv_roc_auc,selected_as_champion
+Logistic Regression,0.764987714709061,False
+Random Forest,0.7566030710510153,False
+XGBoost,0.7759023933662305,True

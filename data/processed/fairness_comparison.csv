@@ -1,0 +1,3 @@
+city_tier,sample_size,actual_refunds,predicted_risky_count,predicted_risky_share,recall,precision
+Metro,634,67,71,0.11198738170347003,0.43283582089552236,0.4084507042253521
+Tier-2,166,18,32,0.1927710843373494,0.5555555555555556,0.3125
