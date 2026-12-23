@@ -98,3 +98,21 @@ def build_features(df):
     )
 
     return features
+
+
+if __name__ == "__main__":
+    input_path = PROCESSED_DATA_DIR / "orders_clean.csv"
+
+    if not input_path.exists():
+        raise FileNotFoundError(
+            "Cleaned orders not found. Run 'python -m src.data' first."
+        )
+
+    cleaned_orders = pd.read_csv(
+        input_path,
+        parse_dates=["order_date"],
+    )
+
+    build_features(cleaned_orders)
+
+    print("\nFeature engineering completed successfully.")
